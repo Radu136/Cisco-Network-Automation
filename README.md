@@ -16,10 +16,10 @@ The underlying network topology was built and verified using Cisco Packet Tracer
 
 ## Scripts Included
 
-### 1. single_connect.py
+### 1. backup.py
 A foundational script that establishes a basic SSH connection to a single Cisco switch, retrieves the running configuration, and prints it to the console. 
 
-### 2. automated_backup.py
+### 2. autoBackup.py
 A robust automation script that iterates through a list of network devices (Switches and Routers). It automatically:
 * Connects via SSH to each device.
 * Extracts the current `running-config`.
